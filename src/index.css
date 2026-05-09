@@ -1,0 +1,23 @@
+:root {
+  font-family: Inter, 'Segoe UI', system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top, rgba(255, 170, 38, 0.1), transparent 24%),
+    linear-gradient(180deg, #15191d 0%, #0f1317 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
