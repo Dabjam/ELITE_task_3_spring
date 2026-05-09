@@ -30,7 +30,7 @@ export const appTheme = createTheme({
   typography: {
     fontFamily: ['Inter', 'Segoe UI', 'system-ui', 'sans-serif'].join(','),
     h1: {
-      fontSize: '3.2rem',
+      fontSize: '2.9rem',
       fontWeight: 800,
       lineHeight: 1.1,
     },
@@ -61,10 +61,14 @@ export const appTheme = createTheme({
           borderRadius: 14,
           textTransform: 'none',
           fontWeight: 700,
-        },
-        containedPrimary: {
-          color: '#18130C',
-          boxShadow: '0 10px 24px rgba(242, 181, 68, 0.22)',
+          paddingInline: 18,
+          '&.MuiButton-containedPrimary': {
+            color: '#18130C',
+            boxShadow: '0 10px 24px rgba(242, 181, 68, 0.22)',
+          },
+          '&.MuiButton-outlined': {
+            borderColor: 'rgba(242, 181, 68, 0.22)',
+          },
         },
       },
     },
@@ -73,6 +77,12 @@ export const appTheme = createTheme({
         root: {
           fontWeight: 700,
           borderRadius: 12,
+          maxWidth: '100%',
+        },
+        label: {
+          overflow: 'hidden',
+          textOverflow: 'ellipsis',
+          whiteSpace: 'nowrap',
         },
       },
     },

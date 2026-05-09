@@ -153,8 +153,8 @@ export function MetricDetailPage() {
                 <ResponsiveContainer width="100%" height="100%">
                   <LineChart data={metric.trend}>
                     <CartesianGrid stroke="rgba(169, 183, 204, 0.15)" strokeDasharray="3 3" />
-                    <XAxis dataKey="label" stroke="#A9B7CC" />
-                    <YAxis stroke="#A9B7CC" />
+                    <XAxis dataKey="label" stroke="#8F938F" />
+                    <YAxis stroke="#8F938F" />
                     <Tooltip
                       formatter={(value) => formatTooltipMetric(value, metric.unitLabel)}
                       contentStyle={{
@@ -240,8 +240,8 @@ export function MetricDetailPage() {
                 <ResponsiveContainer width="100%" height="100%">
                   <BarChart data={metric.regions}>
                     <CartesianGrid stroke="rgba(169, 183, 204, 0.12)" strokeDasharray="3 3" />
-                    <XAxis dataKey="name" stroke="#A9B7CC" />
-                    <YAxis stroke="#A9B7CC" />
+                    <XAxis dataKey="name" stroke="#8F938F" />
+                    <YAxis stroke="#8F938F" />
                     <Tooltip
                       formatter={(value) => formatTooltipMetric(value, metric.unitLabel)}
                       contentStyle={{
@@ -252,7 +252,7 @@ export function MetricDetailPage() {
                     />
                     <Legend />
                     <Bar dataKey="actual" name="Факт" fill={category.accent} radius={[12, 12, 0, 0]} />
-                    <Bar dataKey="target" name="Цель" fill="#5B8DEF" radius={[12, 12, 0, 0]} />
+                    <Bar dataKey="target" name="Цель" fill="#FFC857" radius={[12, 12, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </Box>
@@ -290,7 +290,7 @@ export function MetricDetailPage() {
                       <Typography variant="h3" sx={{ wordBreak: 'break-word' }}>
                         {item.value}
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography variant="body2" color="text.secondary" sx={{ wordBreak: 'break-word' }}>
                         {item.note}
                       </Typography>
                     </Stack>

@@ -111,8 +111,8 @@ export function CategoryPage() {
                 <ResponsiveContainer width="100%" height="100%">
                   <LineChart data={trendData}>
                     <CartesianGrid stroke="rgba(169, 183, 204, 0.15)" strokeDasharray="3 3" />
-                    <XAxis dataKey="label" stroke="#A9B7CC" />
-                    <YAxis stroke="#A9B7CC" />
+                    <XAxis dataKey="label" stroke="#8F938F" />
+                    <YAxis stroke="#8F938F" />
                     <Tooltip
                       contentStyle={{
                         backgroundColor: '#171B20',
@@ -150,8 +150,8 @@ export function CategoryPage() {
                     layout="vertical"
                   >
                     <CartesianGrid stroke="rgba(169, 183, 204, 0.12)" strokeDasharray="3 3" />
-                    <XAxis type="number" stroke="#A9B7CC" />
-                    <YAxis type="category" dataKey="name" width={120} stroke="#A9B7CC" />
+                    <XAxis type="number" stroke="#8F938F" />
+                    <YAxis type="category" dataKey="name" width={120} stroke="#8F938F" />
                     <Tooltip
                       contentStyle={{
                         backgroundColor: '#171B20',

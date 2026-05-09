@@ -46,7 +46,7 @@ export function HomePage() {
             />
 
             <Stack spacing={1.5}>
-              <Typography variant="h1" sx={{ maxWidth: 820 }}>
+              <Typography variant="h1" sx={{ maxWidth: 820, fontSize: { xs: '2.2rem', md: '2.9rem' } }}>
                 Интерактивная витрина ключевых метрик в тёмной панели мониторинга.
               </Typography>
               <Typography variant="body1" color="text.secondary" sx={{ maxWidth: 720 }}>
@@ -216,10 +216,7 @@ export function HomePage() {
                       spacing={1}
                       sx={{ justifyContent: 'space-between', alignItems: 'center' }}
                     >
-                      <Chip
-                        label={category.title}
-                        sx={{ backgroundColor: `${category.accent}28`, maxWidth: '48%' }}
-                      />
+                      <Chip label={category.title} sx={{ backgroundColor: `${category.accent}28`, maxWidth: '48%' }} />
                       <Chip
                         label={formatStatusLabel(metric.status)}
                         color="primary"
@@ -243,11 +240,7 @@ export function HomePage() {
                     </Typography>
                     <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
                       <Chip label={metric.delta} color="success" />
-                      <Chip
-                        label={metric.goal}
-                        variant="outlined"
-                        sx={{ maxWidth: '100%' }}
-                      />
+                      <Chip label={metric.goal} variant="outlined" sx={{ maxWidth: '100%' }} />
                     </Stack>
                     <Button
                       component={RouterLink}
